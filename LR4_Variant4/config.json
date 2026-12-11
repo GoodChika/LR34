@@ -1,0 +1,15 @@
+{
+  "input": { "file_name": "DepthMap_4.dat" },
+  "output": { "file_name": "output/DepthMap_4.amf", "format": "amf" },
+  "reflection_model": {
+    "model": "blinn_phong",
+    "ambient": 0.12,
+    "diffuse": 0.78,
+    "specular": 0.35,
+    "shininess": 32,
+    "roughness": 0.55
+  },
+  "light": { "direction": [-0.4, 0.7, 1.0], "intensity": 1.0 },
+  "camera": { "projection": "orthographic", "yaw": -12, "pitch": 14 },
+  "image_file": "output/blinn_phong.bmp"
+}
